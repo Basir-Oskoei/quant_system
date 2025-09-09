@@ -1,0 +1,22 @@
+project:
+  data_dir: "data_store"
+  timezone: "UTC"
+  log_level: "INFO"
+
+universe:
+  symbols: ["AAPL", "MSFT", "SPY"]
+  start: "2016-01-01"
+  end: "2025-01-01"
+
+backtest:
+  initial_capital: 100000
+  max_gross_leverage: 1.0
+  fee_bps: 1.0          # 0.01% per trade
+  slippage_bps: 2.0     # 0.02% implicit
+  rebalance: "daily"    # daily | weekly | monthly
+
+strategy:
+  name: "momentum"      # momentum | mean_reversion
+  params:
+    fast: 50
+    slow: 200

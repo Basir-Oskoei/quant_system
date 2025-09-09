@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data_store/
+latest_*.csv
+equity_curve.csv
+.vscode/
